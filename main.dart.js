@@ -135462,12 +135462,12 @@ A.cH(n,!1).f.uw("/login",t.X)}}else{n=q.c
 n.toString
 A.cH(n,!1).f.uw("/qr",t.X)}return A.u(null,r)}})
 return A.v($async$Jo,r)},
-Fg(){var s=0,r=A.w(t.z),q
+Fg(){var s=0,r=A.w(t.z)
 var $async$Fg=A.x(function(a,b){if(a===1)return A.t(b,r)
 for(;;)switch(s){case 0:s=2
 return A.p(A.aMa(),$async$Fg)
-case 2:q=b.b.split(".")
-$.aq3=q[q.length-1]
+case 2:b.b.split(".")
+$.aq3="pi_hk_mobile"
 return A.u(null,r)}})
 return A.v($async$Fg,r)},
 H(a){var s=null,r=A.az(a,s,t.l).w,q=$.aN()
